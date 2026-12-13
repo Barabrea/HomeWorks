@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "DZ\\x64\\Debug\\DZ.obj",
+            "outputs": [
+                "DZ\\x64\\Debug\\DZ.cpp.obj.dt.module.json",
+                "DZ\\x64\\Debug\\DZ.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
